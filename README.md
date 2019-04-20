@@ -71,3 +71,10 @@ This obviously isn't a comprehensive list, just my current collction of links an
 - http://answerstedhctbek.onion/ - Hidden Answers
 - http://b34xhb2kjf3nbuyk.onion/ - Stock Insiders
 - http://fullzstr24smu55i.onion/ - Fullz Autoshop - Seems sketchy
+- http://ssn24jrrax4mosjr.onion/ - SSN lookup
+- http://luxchkrw33pwluhh.onion/ - CC Balance Checker
+- http://crdclub4wraumez4.onion/ - EU Carding Forum
+- http://crdclub4wraumez4.onion/showthread.php?t=40146 - Genesis Store - Cookies, Logins, ETC
+- http://briansccxf4qknms.onion/ - Brians Club dumps and cvv
+- http://sanwellsr2fiwriu.onion/ - Accounts for sale
+- http://crdclub4wraumez4.onion/showthread.php?t=23908 - More skimmers for sale
