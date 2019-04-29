@@ -78,3 +78,37 @@ This obviously isn't a comprehensive list, just my current collction of links an
 - http://briansccxf4qknms.onion/ - Brians Club dumps and cvv
 - http://sanwellsr2fiwriu.onion/ - Accounts for sale
 - http://crdclub4wraumez4.onion/showthread.php?t=23908 - More skimmers for sale
+- http://opiatelimlidwmow.onion/ - Opiod seller
+- http://6id6knemqavczyxc4hebboorxg2gpfm3silsfj25jzguagk4q4blepqd.onion/ - Deepcode
+- http://ydtaexmzjs5wokbafe5venp32zr7jj3q6ioaj2f3rc2ak7flde5ldpqd.onion/ - Rex's Hosting
+- http://danielas3rtn54uwmofdo3x2bsdifr47huasnmbgqzfrec5ubupvtpid.onion/ - Daniel's site
+- http://danschat356lctri3zavzh6fbxg2a7lo6z3etgkctzzpspewu7zdsaqd.onion/ - Daniel's Chat
+- http://torlinkwmosjhwl7.onion/ - Fresh Onion Link List
+- http://22gewdhl32bq6tiq.onion/ - Bitcoin genorator***
+- http://2adult2xfruzeron.onion/ - Adult Puzzle
+- http://dropperibhaerr2m.onion/ - File Drop
+- http://2buybrus4y7bg7os.onion/ - 2Buyornot2buy
+- http://2gzxfta4w657xuz7.onion/ - Tabs on the illuminati
+- https://p53lf57qovyuvwsc6xnrppyply3vtqm7l6pcobkmyqsiofyeznfu5uqd.onion/ - Propublica
+- http://uj3wazyk5u4hnvtk.onion/ - Pirate Bay
+- http://torrentzwealmisr.onion/ - Torrentz
+- http://7tm2lzezyjwtpn2s.onion/ - mascherari.press
+- http://2kka4yzbx3mjymsd.onion/ - Guns for sale
+- http://2oywvwmtzdelmiei.onion/ - Majestic garden again? may be phishing
+- http://2ooosblmcnaqvmju.onion/ - Spanish blog?
+- http://2qpmlx7wvq6her7y.onion/ - EtherPad - pastebin
+- http://2ysyukgriqx2mv7t.onion/ - redirect page for hitman scam
+- http://32pbf32xi6ccm63z.onion/ - Sexy MDMA?
+- http://32rfckwhoqfvjdla.onion/ - Scam Thanks
+- http://3ddoscw7kma457af.onion/ - DDos Lords
+- http://3dq2qekopqgxf4nz.onion/ - BTC puzzle bot? ***
+- http://3ehzuhculg42rosa.onion/ - The terminal
+- http://3g34vmdx4v5os7cedsn3s2uk22rkjzlen4a43cymoimufldag4pb6tad.onion/ - Amazon Gift Cards
+- http://3gshsacpm54y2awh.onion/ - Cash Company
+- http://3jkjhrvkdbdkqisnwhdpe4afh2j2g3suhsfcewiemsyk5ecd6gadmxyd.onion/ - Hardended BSD? Software Dev page?
+- http://3k5ucky4az46uu3m.onion/ - Cyber hub
+- https://fauux.neocities.org/ - Wired For Sound - Its not deepweb but may as well be
+- https://angusnicneven.com/ - Terminal 00 - Again not deepweb but may as well be
+- http://3kyfs67npblqmxua.onion/ - Spanish Radio Forum?
+- http://oxwugzccvk3dk6tj.onion/ - Classic 8chan
+- http://pedohub2wdnufl2f.onion/ - Pedohub...
