@@ -129,3 +129,26 @@ This obviously isn't a comprehensive list, just my current collction of links an
 - http://bogdyardcfurxcle.onion/ - Lime Survey
 - http://boot4jdrohd2iljy.onion/ - boot
 - http://botadmin355cjhx3.onion/ - Admin pannel - Russian
+- http://lobbyoosh3xqpiah.onion/ - Hidden Lobby
+- http://cryptbb2gezhohku.onion/ - CryptBB
+- http://zoocabyhwi72pvdj.onion/ - Beastiality Board
+- http://zoosexr3u7qi5bga.onion/ - zoosex
+- http://zzz7hcycjoj7mqc6.onion/ - TheOpenRoad Market
+- http://zzzz4y2xe7vwotcn.onion/ - CB3ROB - Onion List
+- http://222227ew7uyvaj37.onion/ - infocenter
+- http://26jfc54ml6ivi7sh7jtw65bz5yjr77kpzigo6clgljwmdklvzoh73sqd.onion/ - ROOT64 - Training in cybersec
+- http://2bf3ndvfbq7vugli.onion/ - OpenPGP key server
+- http://2dhgql4qicqu2hlg.onion/ - Censored Movies?
+- http://2dto3buny7lk7yhae5bvingsaquc6r452y2ivcxekndqn4iszuigsfad.onion/ - My Awesome Site
+- http://2dwkq63vcdqgfh7v3rk57j4refgledpz4a2r64oe5xjsywm7ofpruryd.onion/ - Black Box - puzzle site?
+- http://2g3r5jtvy4vrb5lq.onion/ - BTC Multiplier
+- http://f7bphdxlqca3sevt.onion/ - DSA
+- http://facebookizqekmhz.onion/ - Hack FB Accounts
+- http://fakeids5bps3l6qb.onion/ - Fake IDs For sale
+- http://familybw6azkhjsc.onion/ - Incest
+- http://fel32ygk7gqkjmcg.onion/ - Felixxx upload
+- http://g2rvhyzcapyxswgu.onion/ - ReSell Shop
+- http://fextz2qukr5mujrg.onion/ - Dump shop
+- http://filegxngeeag634p.onion/ - Bangladesh File hosting
+- http://finaoktqha6caxof.onion/ - Financial Oasis
+- http://fixedlwgc3burzts.onion/ - Fixed Matches (EU)
