@@ -152,3 +152,31 @@ This obviously isn't a comprehensive list, just my current collction of links an
 - http://filegxngeeag634p.onion/ - Bangladesh File hosting
 - http://finaoktqha6caxof.onion/ - Financial Oasis
 - http://fixedlwgc3burzts.onion/ - Fixed Matches (EU)
+- http://flkcpcprcfouwj33.onion/ - Paypal Trasnfer Fourm
+- http://paypaltransfers.com/ - PaypalTransfers(LW)
+- http://deepmartyqzffl5n.onion/ - Yet another Market - good for selling iphones?
+- https://royalcvv.name/ - CC selling store on the lightweb
+- http://hdwikicorldcisiy.onion/ - HD Wiki
+- http://visitorfi5kl7q7i.onion - Visitor Search Engine
+- http://xmh57jrzrnw6insl.onion/ - Torch Search Engine
+- http://7j5c24itghnglnodmlg76j6dxo64hn5sgtrm7q7z4pv4hoexemr2pmid.onion/ - Next Day Delivery
+- http://gmg7jl25ony5g7ws.onion/ - Secure Drop (Mirror?)
+- http://jokerbuzzhyhl5cl.onion/ - JokerBuzz (Info for sale about goverments (prob a scam?))
+- http://5xxqhn7qbtug7cag.onion/ - Black Market Guns (BMG)
+- http://hackurxal34aznxe.onion/ - HackTeam
+- http://vsmgkgnltwzrc7tx.onion/ - Hacking Guide
+- http://countfe766hqe4qd.onion/ - Counterfeiting Center
+- http://222lotto3zga65ot.onion/ - 222lottery - wants a downpayment to join of 0.001btc
+- http://premiumwater.torpress2sarn7xw.onion/ - Premium water?
+- http://tfwdi3izigxllure.onion/ - Apples for BTC
+- http://bzcm5vrvtpbw5qbh.onion/ - CEH
+- http://popfilesxuru7lsr.onion/ - File Hosting and Web Hosting
+- http://popfilesxuru7lsr.onion/~smsonion/ - SMS verification
+- http://kaizushih5iec2mxohpvbt5uaapqdnbluaasa2cmsrrjtwrbx46cnaid.onion/ - Onion Hosting/VPS Service
+- http://76qugh5bey5gum7l.onion/ - DeepWebRadio
+- https://www.facebookcorewwwi.onion/ - FaceBook Official Mirror
+- http://xfmro77i3lixucja.onion/ - Imperial Library
+- http://thundersplv36ecb.onion/ - Thunders Place...
+- http://kxojy6ygju4h6lwn.onion/ - Flashlight News
+- http://pyl7a4ccwgpxm6rd.onion/ - Ethical Hacktivism
+- http://doxbinjs77uawbbl.onion/ - DOXBIN
