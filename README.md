@@ -180,3 +180,20 @@ This obviously isn't a comprehensive list, just my current collction of links an
 - http://kxojy6ygju4h6lwn.onion/ - Flashlight News
 - http://pyl7a4ccwgpxm6rd.onion/ - Ethical Hacktivism
 - http://doxbinjs77uawbbl.onion/ - DOXBIN
+- http://archivecrfip2lpi.onion/ - Internet Archive
+- http://yq6mfhgnosbf5vx5.onion/ - Apple Love - apple-love@secmail.pro
+- http://sale24u3apkfx252.onion/ - SaleTech
+- http://kw4gg6rlji33ch242gmesw4aae6td7fuasqumi7f6rotjogce4yjcwid.onion/ - Phoenix Sec
+- http://q2zsp4e5uif6552yb4izsxd7mxddl5qppm77wqc4jihtruvmgu5wlgid.onion/ - The Cheapest Hitman
+- http://uwd57qermcote3au.onion/ - Secure Drop Mirror
+- http://uyqmzqvu252txhkqfy54a5bn7qk2z3v4vargjvqzm6wwrvgn6lod3fqd.onion/ - Incest Movie
+- http://w363ucprbosdzk2j.onion/ - Galaxy
+- http://wskzxsao5i2copjd.onion/ - it is a mystery
+- http://wp4zbv3crmvalkor.onion/ - BUYBEST
+- http://xvdgb3mwd45awt3q.onion/ - Welcome :) - Daisys Destruction
+- http://xxxxxm43edyju7us.onion/ - Antminer S9
+- http://y44352bfgvznbbumjsqr7jzb6tuehfofnwhxngygtajlyijbnwslv2ad.onion/ - good job
+- http://y557x2f2t3wpckz7wimle4ayt6pygiswtispy63iasdmob3zmttfwjqd.onion/ - Advanced Persistant Threat Red
+- http://zhtroxnqdu7meqvc.onion/ - Undef.info login page?
+- http://loginlibhuwhnmis.onion/ - Z-Library sign on
+- http://zl2wdah266tudbdu.onion/ - Hurt Boy
